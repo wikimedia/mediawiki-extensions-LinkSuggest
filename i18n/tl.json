@@ -1,9 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"AnakngAraw"
+			"AnakngAraw",
+			"Jojit fb"
 		]
 	},
-	"linksuggest-desc": "Magmungkahi ng mga kawing sa mga patnugot habang nasa tanawing pampatnugot",
-	"tog-disablelinksuggest": "Huwag ipakita ang mungkahing kawing"
+	"linksuggest-desc": "Magmungkahi ng mga link sa mga patnugot habang nasa tanawing pampatnugot",
+	"tog-disablelinksuggest": "Huwag ipakita ang mungkahing link"
 }
